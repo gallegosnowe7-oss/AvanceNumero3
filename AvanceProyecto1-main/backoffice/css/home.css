@@ -1,0 +1,206 @@
+/* ==========================
+   GENERAL
+   ========================== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f4f7;
+    display: flex;
+}
+
+/* ==========================
+   SIDEBAR
+   ========================== */
+.sidebar {
+    width: 250px;
+    background: #1d1d38;
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.sidebar nav a {
+    display: block;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+    background: #4a4af3;
+}
+
+.btn-logout {
+    margin-top: auto;
+    padding: 10px;
+    background: #d9534f;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-logout:hover {
+    background: #c9302c;
+}
+
+/* ==========================
+   MAIN CONTENT
+   ========================== */
+.main-content {
+    flex: 1;
+    padding: 0 30px;     /* Quitamos padding superior */
+    padding-top: 15px;   /* Un pequeño espacio bajo el topbar */
+}
+
+/* ==========================
+   TÍTULO + BOTÓN
+   ========================== */
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 !important;        /* QUITA separación con el topbar */
+    padding-top: 10px;           /* Espacio visual mínimo */
+}
+
+/* BOTÓN NUEVO PROYECTO */
+.btn-add {
+    padding: 10px 18px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-add:hover {
+    background: #45a049;
+}
+
+/* ==========================
+   GRID DE PROYECTOS
+   ========================== */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+/* TARJETA */
+.project-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card h3 {
+    margin: 0 0 10px;
+}
+
+.project-card p {
+    flex: 1;
+    color: #555;
+    font-size: 14px;
+}
+
+.card-buttons,
+.project-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+/* BOTONES EDITAR / ELIMINAR */
+.btn-edit {
+    background: #f0ad4e;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-delete {
+    background: #d9534f;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+/* ==========================
+   MODAL
+   ========================== */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    width: 420px;
+    border-radius: 12px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+textarea,
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.modal-buttons {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-primary {
+    padding: 10px 20px;
+    background: #4a4af3;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    padding: 10px 20px;
+    background: #888;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
